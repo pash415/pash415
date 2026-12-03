@@ -9,6 +9,4 @@
 
 **[LINK DOWN](https://claude.ai/artifact/5RYJnms55Xt5KHCpKKSots)** is a point-and-click adventure about a junior network engineer having a very bad day. Playable in the browser; parked for now.
 
-**[Friendtory](https://github.com/pash415/Friendtory)** tracks what you've bought, flags restocks and watches prices.
-
 <sub>Reach me at [aperarash@gmail.com](mailto:aperarash@gmail.com)</sub>
