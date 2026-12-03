@@ -9,11 +9,6 @@ I design Azure platforms, connect identity across on-prem and cloud, and do the 
 
 
 ```diff
-@@ v4 · 2026 · Certified Azure Architect @ Accigo, Stockholm @@
-+ Secure Platform infra team: landing zones, hybrid identity, migrations
-+ Building offerings and doing pre-sales alongside delivery
-~ AZ-700 (Azure networking) in progress
-
 ### Side projects
 
 **[CertRefresh](https://github.com/pash415/CertRefresh)** keeps a team's Microsoft certifications from expiring quietly. It's an Azure Function that tracks renewal dates and nudges people before the deadline.<br>
